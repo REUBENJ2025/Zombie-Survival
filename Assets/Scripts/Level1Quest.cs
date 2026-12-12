@@ -110,6 +110,11 @@ public class Level1Quest : MonoBehaviour
         cutSceneCamera.gameObject.SetActive(false);
         mainCamera.gameObject.SetActive(true);
 
-        Time.timeScale = 1f; // Resume game time after cutscene is finished
+        Time.timeScale = 1f; // Resume game time after cutscene is finished once cutscene camera is deactivated 
+
+        // Update quest text to indicate next objective 
+        quest1Text.color = Color.red;  
+        quest1Text.text = "FIND HIDDEN PORTAL";
+        quest2Text.text = ""; // null string to remove quest text
     }
 }
