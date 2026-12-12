@@ -26,3 +26,5 @@ public class Credits : MonoBehaviour
         SceneManager.LoadScene(0); // Return to main menu from Scene Manger
     }
 }
+
+
